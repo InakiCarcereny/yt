@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header class="max-w-full w-full bg-[#161616] h-[60px] flex items-center justify-center">
+      <nav aria-label="Navegacion principal" class="flex items-center justify-between w-full px-6">
+        <div class="flex items-center justify-center gap-4">
+          <button aria-label="Menu" class="rounded-full p-2 cursor-pointer hover:bg-[#434343] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white" class="icon icon-tabler icons-tabler-filled icon-tabler-menu-2"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M21 6a1 1 0 0 1 -1 1h-16a1 1 0 1 1 0 -2h16a1 1 0 0 1 1 1" /><path d="M21 12a1 1 0 0 1 -1 1h-16a1 1 0 0 1 0 -2h16a1 1 0 0 1 1 1" /><path d="M21 18a1 1 0 0 1 -1 1h-16a1 1 0 0 1 0 -2h16a1 1 0 0 1 1 1" /></svg>
+          </button>
+
+          <div class="flex items-center justify-center gap-2">
+            <span aria-label="Inicio" class="flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#e41111" class="icon icon-tabler icons-tabler-filled icon-tabler-brand-youtube"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18 3a5 5 0 0 1 5 5v8a5 5 0 0 1 -5 5h-12a5 5 0 0 1 -5 -5v-8a5 5 0 0 1 5 -5zm-9 6v6a1 1 0 0 0 1.514 .857l5 -3a1 1 0 0 0 0 -1.714l-5 -3a1 1 0 0 0 -1.514 .857z" /></svg>
+            </span>
+            <h2 class="text-white font-bold text-xl">Premium</h2>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center gap-4">
+          <div class="flex items-center justify-center w-[600px] h-[40px] bg-[#191919] border-[#2e2e2e] border-1 rounded-full">
+            <label for="search" class="sr-only">Buscar</label>
+
+            <input id="search" type="text" placeholder="Buscar" class="placeholder:text-[#5e5e5e] placeholder:font-medium text-white focus:outline-none w-full h-full ml-4" />
+
+            <button aria-label="Buscar" class="bg-[#282828] h-full rounded-r-full border-l-1 border-[#2e2e2e] w-[60px] flex items-center justify-center cursor-pointer focus:outline-none focus:ring-2 focus:ring-white">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" /><path d="M21 21l-6 -6" /></svg>
+            </button>
+          </div>
+
+          <button aria-label="Grabar" class="rounded-full bg-[#282828] p-2 cursor-pointer hover:bg-[#434343] flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-microphone"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 5a3 3 0 0 1 3 -3a3 3 0 0 1 3 3v5a3 3 0 0 1 -3 3a3 3 0 0 1 -3 -3l0 -5" /><path d="M5 10a7 7 0 0 0 14 0" /><path d="M8 21l8 0" /><path d="M12 17l0 4" /></svg>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-center gap-2">
+          <button aria-label="Crear" class="flex items-center justify-center gap-2 cursor-pointer px-4 py-2 rounded-full bg-[#282828] hover:bg-[#434343] focus:outline-none focus:ring-2 focus:ring-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-plus"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 5l0 14" /><path d="M5 12l14 0" /></svg>
+
+            <span class="text-sm text-white font-semibold">
+              Crear
+            </span>
+          </button>
+
+          <button aria-label="Notificaciones" class="flex items-center justify-center cursor-pointer px-2 py-2 rounded-full hover:bg-[#282828] focus:outline-none focus:ring-2 focus:ring-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-bell"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6" /><path d="M9 17v1a3 3 0 0 0 6 0v-1" /></svg>
+          </button>
+
+          <button aria-label="Perfil" class=" flex items-center justify-center cursor-pointer rounded-full focus:outline-none focus:ring-2 focus:ring-white">
+            <img src="/assets/me.jpg" alt="Foto de perfil de usuario" class="rounded-full w-[34px] h-[34px]" />
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <div class="flex max-w-full w-full bg-[#161616] h-[calc(100vh-60px)]">
+      <aside class="flex flex-col max-w-[250px] w-full flex-1">
+        <section class="flex flex-col gap-1 w-full border-b border-b-[#323232] px-6 py-4">
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#ffffff" class="icon icon-tabler icons-tabler-filled icon-tabler-home"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12.707 2.293l9 9c.63 .63 .184 1.707 -.707 1.707h-1v6a3 3 0 0 1 -3 3h-1v-7a3 3 0 0 0 -2.824 -2.995l-.176 -.005h-2a3 3 0 0 0 -3 3v7h-1a3 3 0 0 1 -3 -3v-6h-1c-.89 0 -1.337 -1.077 -.707 -1.707l9 -9a1 1 0 0 1 1.414 0m.293 11.707a1 1 0 0 1 1 1v7h-4v-7a1 1 0 0 1 .883 -.993l.117 -.007z" /></svg>
+
+            <span class="text-white font-medium">
+              Principal
+            </span>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#ffffff" class="icon icon-tabler icons-tabler-filled icon-tabler-video-plus"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 5a3 3 0 0 1 3 3v.381l3.106 -1.552a2 2 0 0 1 2.894 1.789v6.765a2 2 0 0 1 -2.894 1.787l-3.106 -1.552v.382a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3zm-4 4a1 1 0 0 0 -1 1v1h-1a1 1 0 0 0 0 2h1v1a1 1 0 0 0 2 0v-1h1a1 1 0 0 0 0 -2h-1v-1a1 1 0 0 0 -1 -1" /></svg>
+
+            <span class="text-white font-medium">
+              Shorts
+            </span>
+          </a>
+        </section>
+
+        <section class="flex flex-col gap-1 w-full border-b border-b-[#323232] px-6 py-2">
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <span class="text-white font-medium">
+              Suscripciones
+            </span>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-narrow-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 12l14 0" /><path d="M15 16l4 -4" /><path d="M15 8l4 4" /></svg>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <img src="/assets/channel_1.jpg" alt="Canal 1" class="rounded-full w-8 h-8">
+
+            <span class="text-white font-medium">TheGrefg</span>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <img src="/assets/channel_2.jpg" alt="Canal 2" class="rounded-full w-8 h-8">
+
+            <span class="text-white font-medium">Momo</span>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <img src="/assets/channel_3.jpg" alt="Canal 3" class="rounded-full w-8 h-8">
+
+            <span class="text-white font-medium">Wasian</span>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <img src="/assets/channel_4.jpg" alt="Canal 4" class="rounded-full w-8 h-8">
+
+            <span class="text-white font-medium">Cesar Baker</span>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <img src="/assets/channel_5.jpg" alt="Canal 5" class="rounded-full w-8 h-8">
+
+            <span class="text-white font-medium">RubiusZ</span>
+          </a>
+
+          <a href="#" class="flex items-center gap-4 w-full hover:bg-[#282828] rounded-xl p-2">
+            <img src="/assets/channel_6.jpg" alt="Canal 6" class="rounded-full w-8 h-8">
+
+            <span class="text-white font-medium">K3soju</span>
+          </a>
+        </section>
+      </aside>
+
+      <main class="flex-1 px-10 py-5">
+        <header class="flex items-center gap-4">
+          <button class="text-white font-semibold bg-[#282828] hover:bg-white hover:text-black px-3 py-1 rounded-lg">
+            Todos
+          </button>
+
+          <button class="text-white font-semibold bg-[#282828] hover:bg-white hover:text-black px-3 py-1 rounded-lg">
+            Videojuegos
+          </button>
+
+          <button class="text-white font-semibold bg-[#282828] hover:bg-white hover:text-black px-3 py-1 rounded-lg">
+            Programacion
+          </button>
+
+          <button class="text-white font-semibold bg-[#282828] hover:bg-white hover:text-black px-3 py-1 rounded-lg">
+            Sistema operativos
+          </button>
+
+          <button class="text-white font-semibold bg-[#282828] hover:bg-white hover:text-black px-3 py-1 rounded-lg">
+            Noticias
+          </button>
+
+          <button class="text-white font-semibold bg-[#282828] hover:bg-white hover:text-black px-3 py-1 rounded-lg">
+            Musica
+          </button>
+        </header>
+      </main>
+    </div>
+  </body>
+</html>
